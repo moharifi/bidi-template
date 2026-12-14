@@ -1,0 +1,15 @@
+{
+  "name": "bidi-template",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "description": "Isolate dynamic Arabic and Latin values in plain-text templates using Unicode direction controls.",
+  "type": "module",
+  "exports": "./index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
